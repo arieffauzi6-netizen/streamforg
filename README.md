@@ -1,5 +1,3 @@
-# streamforg
-
 # Streamforg
 
 **Streamforg** adalah aplikasi desktop lokal (*local-first*) untuk streamer **YouTube Live** dan **TikTok Live** yang memudahkan pengelolaan **Chat Overlay**, **Pin/Semat Chat**, **Sound Notif & TTS**, serta **Media Overlay** (Vertikal 9:16, Horizontal 16:9, Starting Soon, BRB, dan Ending) secara langsung di **OBS Studio** maupun **TikTok LIVE Studio**.
